@@ -1,4 +1,5 @@
-var findMediamSorted = function(nums) {
+var findMedianSorted = function(nums) {
+  console.log("Finding median with findMedianSorted function...");
   if (nums.length === 0) return null;
   var n = nums.length;
   const sorted = nums.slice().sort((a, b) => a - b);
@@ -8,7 +9,7 @@ var findMediamSorted = function(nums) {
     ? sorted[mid]
     : (sorted[mid - 1] + sorted[mid]) / 2;
 }
-  
+
 // Examples
-console.log(findMediamSorted([5, 2, 9, 1, 7]));    // Output: 5
-console.log(findMediamSorted([5, 2, 9, 1, 7, 6])); // Output: 5.5
+console.log(findMedianSorted([5, 2, 9, 1, 7]));    // Output: 5
+console.log(findMedianSorted([5, 2, 9, 1, 7, 6])); // Output: 5.5
